@@ -31,8 +31,7 @@ submitted attempt); Zenodo/DataCite (a 2026-12-13 claim of density
 zero for bad n, not used here); OEIS (no sequence for this census
 located). Dated searches, not a priority proof.
 
-Repository: see README.md in this package for the GitHub URL once
-published. Rerun: ./run.sh, or python3 verify.py (ALL CHECKS PASS).
+Repository: https://github.com/davidbp87-droid/erdos-453-pomerance-bad-census
 
 Publish consent: yes.
 
